@@ -30,7 +30,7 @@ spec:
     spec:
       containers:
         - name: grav
-          image: getgrav/grav:latest
+          image: getgrav/grav:latest@sha256:d95e50ccc794df2cb934fe3d587caf9f9517df6708497d9c71ae80b805e4c2c1
           imagePullPolicy: Always
           ports:
             - name: http
