@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: adminer
-          image: adminer:latest@sha256:7605e298e5a2ac74d806283362fa253a4e0a42cfd881e8fa2c155f0631899f6c
+          image: adminer:latest@sha256:ca19a3992ca910769482874ddea3420da330232d29b36586ee3a78e0766dbfa5
           imagePullPolicy: Always
           ports:
             - name: http
