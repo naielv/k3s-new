@@ -19,7 +19,7 @@ spec:
         fsGroupChangePolicy: OnRootMismatch
       containers:
         - name: couchdb
-          image: apache/couchdb:3.5.3@sha256:d6bc2568f38d9f568afdc09cb33b871608db861201d885e34769878049da43f2
+          image: apache/couchdb:3.5.4@sha256:b9cf90a577feace24781abd1c50b4094c275113d966952313e01b40d3aa559f1
           imagePullPolicy: IfNotPresent
           resources:
             requests:
