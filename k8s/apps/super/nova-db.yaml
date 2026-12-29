@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: pocketbase
-          image: ghcr.io/muchobien/pocketbase:latest@sha256:e72bad07b01cfb172ddef867a5ee98cf68491672f763a2c4622b761d01847635
+          image: ghcr.io/muchobien/pocketbase:latest@sha256:46be34a94fb365ce104c62b7ddba3f2b43556a65ffce0b886c3e8e11853de2ce
           imagePullPolicy: Always
           ports:
             - name: http
